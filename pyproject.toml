@@ -1,0 +1,24 @@
+[project]
+name = "caplite"
+version = "1.0.0"
+description = "CapLite: prompt-injection defense for small language model agents without model-written security artifacts"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zimo Xu" }, { name = "Wenzhuo Liu" }, { name = "Hideki Nakayama" }]
+dependencies = [
+  "agentdojo==0.1.35",
+  "openai==1.82.1",
+  "pydantic>=2.8",
+]
+
+[project.optional-dependencies]
+# IPIGuard and DRIFT ports; CaMeL additionally needs the authors' `camel` package (see README)
+baselines = ["networkx==3.6.1", "json-repair==0.63.5", "pydantic-ai==0.2.12"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

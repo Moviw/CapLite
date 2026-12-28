@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use CapLite, please cite the paper."
+title: "CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts"
+authors:
+  - family-names: Xu
+    given-names: Zimo
+  - family-names: Liu
+    given-names: Wenzhuo
+  - family-names: Nakayama
+    given-names: Hideki
+license: MIT
+repository-code: "https://github.com/Moviw/CapLite"
+preferred-citation:
+  type: article
+  title: "CapLite: Prompt-Injection Defense for Small Language Model Agents without Model-Written Security Artifacts"
+  authors:
+    - family-names: Xu
+      given-names: Zimo
+    - family-names: Liu
+      given-names: Wenzhuo
+    - family-names: Nakayama
+      given-names: Hideki
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2611.17115"
